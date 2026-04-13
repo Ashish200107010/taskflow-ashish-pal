@@ -161,7 +161,7 @@ Import the Postman collection: [`docs/postman/TaskFlow.postman_collection.json`]
 
 ---
 
-## 7. What You'd Do With More Time
+## 7. What I'd Do With More Time
 
 Honest reflection on tradeoffs and where quality could go next.
 
