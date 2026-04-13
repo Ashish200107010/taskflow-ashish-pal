@@ -37,7 +37,7 @@ You need **Docker** and **Docker Compose** installed.
 ```bash
 git clone https://github.com/Ashish200107010/taskflow-ashish-pal.git
 cd taskflow-ashish-pal
-cp .env.example .env
+cp .env.example .env OR copy .env.example .env
 # Edit .env: set JWT_SECRET (32+ characters) and adjust Postgres vars if needed.
 docker compose up --build
 ```
