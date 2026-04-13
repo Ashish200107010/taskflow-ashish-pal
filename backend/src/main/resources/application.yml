@@ -1,0 +1,33 @@
+# Secrets (JWT_SECRET) and DB settings must come from the environment or .env — see .env.example.
+spring:
+  application:
+    name: taskflow
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc:
+          time_zone: UTC
+
+server:
+  shutdown: graceful
+
+# Log files under ./logs/ (rolling by date + size; see logback-spring.xml). 
+logging:
+  file:
+    path: logs
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-hours: 24
+  cors:
+    allowed-origins: ${APP_CORS_ORIGINS:http://localhost:3000}
